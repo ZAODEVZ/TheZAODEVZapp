@@ -29,7 +29,7 @@ export default function Build() {
                 <Terminal size={12} /> Build on The ZAO
               </span>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-black text-white leading-[1.05] tracking-tight">
-                This is the <span className="text-gradient-gold" style={{ filter: "drop-shadow(0 0 28px rgba(234,179,8,0.26))" }}>Devz</span> side of the ZAO
+                This is the <span className="text-gradient-gold" style={{ filter: "drop-shadow(0 0 28px rgba(234,179,8,0.26))" }}>CreatorZ</span> side of the ZAO
               </h1>
               <p className="mt-6 text-lg text-white/60 max-w-2xl leading-relaxed">
                 An AI-operated, Farcaster-native network with open repos and real on-chain primitives. Bring an idea, prototype it in the lab, ship it in public, and earn Respect for what you build.

@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 
 /* ─────────────────────────────  AUDIENCES  ───────────────────────────── */
-/* Everyone the ZAO caters for. The Developer lane leads — this is the Devz side. */
+/* Everyone the ZAO caters for. The Developer lane leads — this is the CreatorZ side. */
 
 export interface Audience {
   key: string;

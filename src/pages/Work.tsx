@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Reveal } from "@/components/motion";
 
-const MAILTO = "mailto:info@thezao.com?subject=" + encodeURIComponent("ZAO DEVZ project");
+const MAILTO = "mailto:info@thezao.com?subject=" + encodeURIComponent("ZAO CreatorZ project");
 
 const PACKAGES = [
   {
@@ -85,7 +85,7 @@ export default function Work() {
                 We build the software behind <span className="text-gradient-gold">music events</span> and online communities.
               </h1>
               <p className="mt-6 text-lg text-white/75 max-w-xl leading-relaxed">
-                Event sites, ticket pages, bots and the tools your team runs the day on. Built by ZAO DEVZ, the developer team of The ZAO.
+                Event sites, ticket pages, bots and the tools your team runs the day on. Built by ZAO CreatorZ, the team of builders and artists at The ZAO.
               </p>
             </Reveal>
             <Reveal delay={0.1} className="mt-9 flex flex-col sm:flex-row gap-4">

@@ -5,7 +5,7 @@ import { Reveal } from "@/components/motion";
 
 const PERKS = [
   { icon: Sparkles, title: "Free, beginner to pro", desc: "Four tiers of hands-on lessons. No coding background needed to start." },
-  { icon: HandHelping, title: "ZAO Devz assistance", desc: "Build something cool and our team helps you push it further with real dev support." },
+  { icon: HandHelping, title: "ZAO CreatorZ assistance", desc: "Build something cool and our team helps you push it further with real dev support." },
   { icon: LayoutGrid, title: "Featured in the App Store", desc: "Ready apps can get listed in the ZAO App Store for the whole ecosystem to see." },
 ];
 
@@ -65,7 +65,7 @@ export default function VibeCodePromoSection() {
               <Reveal delay={0.12}>
                 <p className="mt-5 text-white/60 text-base sm:text-lg max-w-2xl leading-relaxed">
                   Free, hands-on lessons on building real software with an AI pair-programmer. Ship something cool
-                  and the ZAO Devz team will help you push it further, with a shot at getting featured in the{" "}
+                  and the ZAO CreatorZ team will help you push it further, with a shot at getting featured in the{" "}
                   <Link to="/apps" className="text-gold font-semibold hover:underline">ZAO App Store</Link>.
                 </p>
               </Reveal>

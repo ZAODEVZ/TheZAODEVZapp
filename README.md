@@ -1,6 +1,6 @@
 # TheZAODEVZapp
 
-The ZAO DEVZ site ("ThaZao Devs"): the dev team's front page. It covers ZABAL Gamez, Vibe Code, who the team builds for, and the app store of ZAO apps.
+The ZAO CreatorZ site (was ZAO DEVZ): the team's front page. It covers ZABAL Gamez, Vibe Code, who the team builds for, and the app store of ZAO apps.
 
 - Live: https://the-zaodev-zapp-new.vercel.app
 - Started in Lovable (Vite, React, TypeScript, shadcn/ui, Tailwind). Supabase folder included.

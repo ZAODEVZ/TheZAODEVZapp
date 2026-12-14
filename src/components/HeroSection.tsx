@@ -89,7 +89,7 @@ export default function HeroSection() {
               <Globe size={12} /> Recruiting Worldwide
             </span>
             <p className="text-lg text-white/55 leading-relaxed">
-              ThaZao Devz is a global team of elite developers building cutting-edge
+              ZAO CreatorZ is a global team building cutting-edge
               applications across Web3, FinTech, and enterprise platforms. Teams in the{" "}
               <strong className="text-gold font-semibold">USA</strong> and{" "}
               <strong className="text-gold font-semibold">Africa</strong>, with{" "}
