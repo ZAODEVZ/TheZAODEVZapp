@@ -86,7 +86,7 @@ export const VIBE_TIERS: VibeTier[] = [
     level: "Tier 4",
     label: "Pro",
     tagline: "Build like a team",
-    blurb: "Work the way ZAO Devz teams do: delegating to agents, reviewing carefully, and building things others can build on.",
+    blurb: "Work the way ZAO CreatorZ teams do: delegating to agents, reviewing carefully, and building things others can build on.",
     icon: Crown,
     grad: ["#f43f5e", "#eab308"],
     glow: "rgba(244,63,94,0.5)",

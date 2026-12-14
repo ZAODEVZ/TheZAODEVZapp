@@ -230,7 +230,7 @@ export default function Learn() {
             <div className="absolute inset-0 opacity-30 pointer-events-none" style={{ background: "radial-gradient(ellipse at 50% 0%, rgba(234,179,8,0.25), transparent 60%)" }} />
             <div className="relative">
               <h2 className="font-heading font-black text-white text-2xl sm:text-4xl tracking-tight">Ready to build on it?</h2>
-              <p className="mt-3 text-white/60 text-sm sm:text-base max-w-lg mx-auto">The Devz side is where the network gets built. Here is exactly how to start shipping and earning Respect.</p>
+              <p className="mt-3 text-white/60 text-sm sm:text-base max-w-lg mx-auto">The CreatorZ side is where the network gets built. Here is exactly how to start shipping and earning Respect.</p>
               <Link to="/build" className="shimmer inline-flex items-center gap-2 mt-7 px-8 py-4 rounded-2xl font-bold text-[hsl(216,50%,10%)]" style={{ background: "linear-gradient(135deg, hsl(42 95% 70%), hsl(38 90% 52%))", boxShadow: "0 8px 36px rgba(234,179,8,0.42), inset 0 1px 0 rgba(255,255,255,0.3)" }}>
                 Go to Build on the ZAO <ArrowRight size={18} />
               </Link>

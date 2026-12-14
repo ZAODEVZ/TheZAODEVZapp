@@ -54,7 +54,7 @@ export default function AudienceSection() {
             One network,<br className="sm:hidden" /> <span className="text-gradient-gold">every kind of builder</span>
           </h2>
           <p className="mt-4 text-white/55 text-sm sm:text-base leading-relaxed">
-            The ZAO returns profit, data, and IP rights to the people who make things. Pick who you are and see your way in. This is the Devz side, so builders get the deep end.
+            The ZAO returns profit, data, and IP rights to the people who make things. Pick who you are and see your way in. This is the CreatorZ side, so builders get the deep end.
           </p>
         </Reveal>
 

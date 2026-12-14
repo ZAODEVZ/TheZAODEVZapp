@@ -190,7 +190,7 @@ export default function VibeCode() {
               <p className="mt-3 text-white/60 text-sm leading-relaxed max-w-lg mx-auto">
                 Finished a lesson or shipped something with vibe coding? Send it over. We review submissions,
                 add approved builds to the showcase above, and cool ones get hands-on dev assistance from the
-                ZAO Devz team plus a shot at getting listed in the{" "}
+                ZAO CreatorZ team plus a shot at getting listed in the{" "}
                 <Link to="/apps" className="text-gold font-semibold hover:underline">ZAO App Store</Link>.
               </p>
               <ul className="mt-6 text-left max-w-md mx-auto space-y-2 text-sm text-white/60">
